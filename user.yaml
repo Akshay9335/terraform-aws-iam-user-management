@@ -1,0 +1,7 @@
+users:
+  - name: ram
+    roles: [AmazonEC2FullAccess, AmazonS3FullAccess]
+  - name: shyam
+    roles: [AdministratorAccess]
+  - name: rishi
+    roles: [AmazonDynamoDBFullAccess, AmazonS3FullAccess]
